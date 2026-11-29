@@ -5270,3 +5270,13 @@ main>div>section:has(> .team-section) {
     transition: none;
   }
 }
+
+/* Index page: use normal document flow instead of stacked sticky panels. */
+body#top main > div > section:has(> .Sec1),
+body#top main > div > section:has(> .Sec2),
+body#top main > div > .Sec3,
+body#top .Sec3 {
+  position: relative;
+  top: auto;
+  margin-top: 0;
+}

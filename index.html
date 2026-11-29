@@ -7,19 +7,19 @@
   <title>Home</title>
   <!-- font-family: "Spartan", sans-serif; -->
   <!-- <link href="https://fonts.googleapis.com/icon?family=Material+Icons"rel="stylesheet"> -->
-  <link rel="stylesheet" href="/Robotics_Website_25_26/pages/style.css" />
-  <link rel="icon" type="image/png" href="/Robotics_Website_25_26/assets/lionrobot.png" />
-  <script type="module" src="/Robotics_Website_25_26/js/include.js"></script>
+  <link rel="stylesheet" href="pages/style.css" />
+  <link rel="icon" type="image/png" href="assets/lionrobot.png" />
+  <script type="module" src="js/include.js"></script>
   <script type="module" src="https://cdn.jsdelivr.net/npm/ldrs/dist/auto/grid.js"></script>
 </head>
 
 <body id="top">
-  <audio id="click-sound" src="/Robotics_Website_25_26/assets/click_effect.mp3" preload="auto"></audio>
+  <audio id="click-sound" src="assets/click_effect.mp3" preload="auto"></audio>
   <div id="loading-overlay">
     <l-grid size="60" speed="1.5" color="white"></l-grid>
     <p>Loading...</p>
   </div>
-  <div id="NavBarSection" data-include="/Robotics_Website_25_26/pages/template.html#TemplateNavBar"></div>
+  <div id="NavBarSection" data-include="pages/template.html#TemplateNavBar"></div>
   <main>
     <div>
       <section>
@@ -27,13 +27,10 @@
           <div class="hero-content">
             <h1>LHS <br> ROBOTICS</h1>
           </div>
-          <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
-          <dotlottie-wc src="https://lottie.host/0b131131-d9f8-4988-b835-4fd0a2e14051/Q4cX1MRMUa.lottie"
-            class="responsive-lottie" speed="1" autoplay loop>
-          </dotlottie-wc>
+
         </div>
       </section>
-      <section style="position: sticky; top: 0">
+      <section>
         <div class="Sec1">
           <div class="subsec1">
             <div class="subsec1_img">
@@ -43,7 +40,7 @@
               <div class="bottom-left"></div>
               <div class="bottom-right"></div>
 
-              <img src="/Robotics_Website_25_26/assets/Team.png" alt="Tea" class="hero-tea-image">
+              <img src="assets/Team.png" alt="Tea" class="hero-tea-image">
             </div>
 
             <div class="subsec1_txt scroll-reveal">
@@ -54,15 +51,14 @@
                   events, and explore the latest in robotics technology.</span>
               </p>
 
-              <button>
-                <a href="/Robotics_Website_25_26/pages/about.html" class="meetTeam"
-                  style="color: #78ff87; border: #78ff87">Meet The Team ➜</a>
+              <button class="subsec3_btn" onclick="window.location.href='pages/about.html'">
+                <p>Meet The Team <span class="button-tomato" aria-hidden="true"></span></p>
               </button>
             </div>
           </div>
         </div>
       </section>
-      <section style="position: sticky; top: 0">
+      <section>
         <div class="Sec2 autoshow2">
           <div class="subsec2">
             <div class="subsec2_title">
@@ -73,45 +69,45 @@
             <div class="carousel">
               <div class="group">
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img001.jpg" alt="Robotics Image 1">
+                  <img src="assets/Img001.jpg" alt="Robotics Image 1">
                   <div class="card-text">Robotics Project 1</div>
                 </div>
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img002.jpg" alt="Robotics Image 2">
+                  <img src="assets/Img002.jpg" alt="Robotics Image 2">
                   <div class="card-text">Robotics Project 2</div>
                 </div>
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img003.jpg" alt="Robotics Image 3">
+                  <img src="assets/Img003.jpg" alt="Robotics Image 3">
                   <div class="card-text">Robotics Project 3</div>
                 </div>
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img004.jpg" alt="Robotics Image 4">
+                  <img src="assets/Img004.jpg" alt="Robotics Image 4">
                   <div class="card-text">Robotics Project 4</div>
                 </div>
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img005.jpg" alt="Robotics Image 5">
+                  <img src="assets/Img005.jpg" alt="Robotics Image 5">
                   <div class="card-text">Robotics Project 5</div>
                 </div>
               </div>
               <div class="group" aria-hidden="true">
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img006.jpg" alt="Robotics Image 6">
+                  <img src="assets/Img006.jpg" alt="Robotics Image 6">
                   <div class="card-text">Robotics Project 6</div>
                 </div>
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img007.jpg" alt="Robotics Image 7">
+                  <img src="assets/Img007.jpg" alt="Robotics Image 7">
                   <div class="card-text">Robotics Project 7</div>
                 </div>
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img008.jpg" alt="Robotics Image 8">
+                  <img src="assets/Img008.jpg" alt="Robotics Image 8">
                   <div class="card-text">Robotics Project 8</div>
                 </div>
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img009.jpg" alt="Robotics Image 9">
+                  <img src="assets/Img009.jpg" alt="Robotics Image 9">
                   <div class="card-text">Robotics Project 9</div>
                 </div>
                 <div class="card">
-                  <img src="/Robotics_Website_25_26/assets/Img010.jpg" alt="Robotics Image 10">
+                  <img src="assets/Img010.jpg" alt="Robotics Image 10">
                   <div class="card-text">Robotics Project 10</div>
                 </div>
               </div>
@@ -120,7 +116,7 @@
         </div>
       </section>
 
-      <div class="Sec3" style="position: sticky; top: 0">
+      <div class="Sec3">
         <div class="subsec3">
           <div class="subsec3_heading">
             <h1>
@@ -129,7 +125,7 @@
             </h1>
             <button class="subsec3_btn" sryle="color: #78ff87"
               onclick='window.open("https://www.bestrobotics.org", "_blank")'>
-              <p>Learn More ➜</p>
+              <p>Learn More <span class="button-tomato" aria-hidden="true"></span></p>
             </button>
           </div>
           <!-- <p style="padding-bottom: 1rem"></p> -->
@@ -199,40 +195,8 @@
       </div>
       <!-- <section class="Sec4">h</section> -->
     </div>
-    <div class="Sec4">
-      <div class="testimonial">
-        <div class="testimonial_txt">
-          <p style="color: white">HEAR FROM THE LOCAL COMMUNITY</p>
-          <div class="scroll-reveal2">
-            <h1>
-              <span>
-                "Working with Veritas has been a game changer.
-                The precision and efficiency it brings to our projects is unmatched.
-                Its allowed us to be more flexible whilst being very precise in our projects. - Ananya"
-              </span>
-            </h1>
-          </div>
-        </div>
-        <div class="test">
-          <div class="testimonial_id">
-            <img src="/Robotics_Website_25_26/assets/JenniferVoith.jpeg" alt="Jennifer Voith"
-              class="testimonial-image" />
-            <h1>Jennifer Voith<br />Risk Policy Specialist - EBAY</h1>
-          </div>
-          <div class="testimonial_audio_container">
-
-            <img src="/Robotics_Website_25_26/assets/Soundwave.png" alt="Click to play/pause audio"
-              id="audioToggleImage" class="audio-image-toggle" />
-            <audio controls class="testimonial-audio">
-              <source src="/Robotics_Website_25_26/assets/Testimonial.mp3" type="audio/mpeg">
-              Your browser does not support the audio element.
-            </audio>
-          </div>
-        </div>
-      </div>
-    </div>
   </main>
-  <div id="FooterSection" data-include="/Robotics_Website_25_26/pages/template.html#TemplateFooter"></div>
+  <div id="FooterSection" data-include="pages/template.html#TemplateFooter"></div>
 
   <script>
     const clickSound = document.getElementById("click-sound");
