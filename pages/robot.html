@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <!-- font-family: "Spartan", sans-serif; -->
+  <!-- <link href="https://fonts.googleapis.com/icon?family=Material+Icons"rel="stylesheet"> -->
+  <link rel="stylesheet" href="/Robotics_Website_25_26/pages/style.css">
+  <link rel="icon" type="image/png" href="/Robotics_Website_25_26/assets/lionrobot.png" />
+  <script type="module" src="/Robotics_Website_25_26/js/include.js"></script>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/ldrs/dist/auto/grid.js"></script>
+</head>
+
+<body id="top">
+  <!-- <audio id="click-sound" src="../assets/click_effect.mp3" preload="auto"></audio> -->
+  <div id="loading-overlay">
+    <l-grid size="60" speed="1.5" color="#edeae5"></l-grid>
+    <p>Loading...</p>
+  </div>
+  <div id="NavBarSection" data-include="/Robotics_Website_25_26/pages/template.html#TemplateNavBar"></div>
+  <main>
+    <div>
+      <section>
+        <div class="hero_sec_contact">
+            <h1>Meet <span class="accent-circle">ROMA!</span></h1>
+        </div>
+      </section>
+
+      <div id="parent">
+        <div class="robot_desc">
+            <ul>
+                <li id="feature1">
+                    <h1>Funnel Intake</h1>
+                    <p><strong>Guided Capture System</strong></p>
+                    <p>A wide funnel opening steers scattered objects into one collection zone, so the robot doesn't have to line up perfectly to grab them.</p>
+                    <p class="feature-benefits">Wide capture range &bull; Self-centering intake</p>
+                </li>
+                <li id="feature2">
+                    <h1>Bulldozer Drive</h1>
+                    <p><strong>Full-Force Clearing</strong></p>
+                    <p>Once objects are funneled in, the wooden board pushes everything forward in one sweep and clears the field fast.</p>
+                    <p class="feature-benefits">High-torque push &bull; Moves many objects per pass</p>
+                </li>
+                <li id="feature3">
+                    <h1>Stabilized Lift Arm</h1>
+                    <p><strong>Parallel-Link Precision</strong></p>
+                    <p>Two PVC arms spread out from the center at the back to hold the end block level, so it drops straight down every time instead of tilting.</p>
+                    <p class="feature-benefits">Zero-tilt vertical travel &bull; Steady, repeatable placement</p>
+                </li>
+            </ul>
+        </div>
+        <div class="robot_img">
+          <img src="/Robotics_Website_25_26/assets/robot.png" alt="Robot Image">
+        </div>
+      </div>
+
+    </div>
+
+    <div class="robot_sec2">
+      <div class="robot_sec2_header">
+        <h2>Explore Our Features</h2>
+        <p>Discover the amazing capabilities of ROMA with our interactive cards below.</p>
+      </div>
+      <div id="robot_sec2_cards">
+<!-- AI Vision System -->
+<div class="robot_sec2_card">
+  <div class="robot_sec2_card-content">
+    <div class="robot_sec2_card-image">
+      <i class="fa-solid fa-camera"></i>
+    </div>
+    <div class="robot_sec2_card-info-wrapper">
+      <div class="robot_sec2_card-info">
+        <i class="fa-solid fa-camera"></i>
+        <div class="robot_sec2_card-info-title">
+          <h3>AI Vision System</h3>
+          <h4>Smart Tag Detection</h4>
+          <p>VEX's AI Vision Sensor scans the field for tags in real time so the robot always knows where it is and where it's going.</p>
+          <ul>
+            <li>Real-time tag recognition</li>
+            <li>Fast target lock-on</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Smart Table Service -->
+<div class="robot_sec2_card">
+  <div class="robot_sec2_card-content">
+    <div class="robot_sec2_card-image">
+      <i class="fa-solid fa-utensils"></i>
+    </div>
+    <div class="robot_sec2_card-info-wrapper">
+      <div class="robot_sec2_card-info">
+        <i class="fa-solid fa-utensils"></i>
+        <div class="robot_sec2_card-info-title">
+          <h3>Smart Table Service</h3>
+          <h4>Automated Meal Delivery</h4>
+          <p>The vision system checks whether each table is filled or empty, then delivers meals only to the ones that need them, so nothing gets wasted.</p>
+          <ul>
+            <li>Table status detection</li>
+            <li>Precise meal drop-off</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Plate-Lock Claw -->
+<div class="robot_sec2_card">
+  <div class="robot_sec2_card-content">
+    <div class="robot_sec2_card-image">
+      <i class="fa-solid fa-hand"></i>
+    </div>
+    <div class="robot_sec2_card-info-wrapper">
+      <div class="robot_sec2_card-info">
+        <i class="fa-solid fa-hand"></i>
+        <div class="robot_sec2_card-info-title">
+          <h3>Plate-Lock Claw</h3>
+          <h4>Secure Grip Technology</h4>
+          <p>Two curved halves meet like a split cylinder, both driven by one geared servo. They lock under the thick rim of a plate for a firm, no-slip lift.</p>
+          <ul>
+            <li>Single-servo synchronized grip</li>
+            <li>Rim-lock design for steady carrying</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Autonomous Navigation -->
+<div class="robot_sec2_card">
+  <div class="robot_sec2_card-content">
+    <div class="robot_sec2_card-image">
+      <i class="fa-solid fa-route"></i>
+    </div>
+    <div class="robot_sec2_card-info-wrapper">
+      <div class="robot_sec2_card-info">
+        <i class="fa-solid fa-route"></i>
+        <div class="robot_sec2_card-info-title">
+          <h3>Autonomous Navigation</h3>
+          <h4>Hands-Free Operation</h4>
+          <p>In autonomous mode, the robot should search for and lock onto tags by itself, then follow configured steps to complete attemptt.</p>
+          <ul>
+            <li>Self-guided tag search</li>
+            <li>Staged steps</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Spatula Retrieval Tool -->
+<div class="robot_sec2_card">
+  <div class="robot_sec2_card-content">
+    <div class="robot_sec2_card-image">
+      <i class="fa-solid fa-spoon"></i>
+    </div>
+    <div class="robot_sec2_card-info-wrapper">
+      <div class="robot_sec2_card-info">
+        <i class="fa-solid fa-spoon"></i>
+        <div class="robot_sec2_card-info-title">
+          <h3>Spatula Retrieval Tool</h3>
+          <h4>Precision Item Extraction</h4>
+          <p>A thin spatula slides under items in tight spaces like the fridge and lifts them out cleanly, without knocking over anything nearby.</p>
+          <ul>
+            <li>Low-profile reach</li>
+            <li>Gentle, controlled pickup</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Power Management -->
+<div class="robot_sec2_card">
+  <div class="robot_sec2_card-content">
+    <div class="robot_sec2_card-image">
+      <i class="fa-solid fa-bolt"></i>
+    </div>
+    <div class="robot_sec2_card-info-wrapper">
+      <div class="robot_sec2_card-info">
+        <i class="fa-solid fa-bolt"></i>
+        <div class="robot_sec2_card-info-title">
+          <h3>Power Management</h3>  
+          <h4>Efficient Energy Use</h4>
+          <p>Fast charging/energy recovery, comes with amazing battery health</p>
+
+        </div>    
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+      </div>
+
+
+  </main>
+  <script>document.getElementById("robot_sec2_cards").onmousemove = e => {
+      for (const card of document.getElementsByClassName("robot_sec2_card")) {
+        const rect = card.getBoundingClientRect(),
+          x = e.clientX - rect.left,
+          y = e.clientY - rect.top;
+
+        card.style.setProperty("--mouse-x", `${x}px`);
+        card.style.setProperty("--mouse-y", `${y}px`);
+      };
+    }
+
+  </script>
+  <script>
+    const parent = document.getElementById('parent');
+    const feature1 = document.getElementById('feature1');
+    const feature2 = document.getElementById('feature2');
+    const feature3 = document.getElementById('feature3');
+
+    function handleScroll() {
+      if (window.innerWidth <= 768) {
+        feature1.classList.add('visible');
+        feature2.classList.add('visible');
+        feature3.classList.add('visible');
+        return;
+      }
+
+      const parentTop = parent.offsetTop;
+      // Exclude the final reading space so it doesn't delay feature reveals.
+      const parentHeight = parent.offsetHeight - window.innerHeight;
+      const scrollY = window.scrollY + window.innerHeight / 2;
+
+      const scrollProgress = (scrollY - parentTop) / parentHeight * 100;
+
+      if (scrollProgress >= 25) feature1.classList.add('visible');
+      if (scrollProgress >= 60) feature2.classList.add('visible');
+      if (scrollProgress >= 80) feature3.classList.add('visible');
+    }
+
+    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('resize', handleScroll);
+
+    handleScroll();
+  </script>
+
+  <div id="FooterSection" data-include="/Robotics_Website_25_26/pages/template.html#TemplateFooter"></div>
+  <!-- <script>
+    const clickSound = document.getElementById('click-sound');
+
+    document.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', function(event) {
+        if (
+          event.button === 0 &&
+          !event.metaKey &&
+          !event.ctrlKey &&
+          !event.shiftKey &&
+          !event.altKey
+        ) {
+          event.preventDefault();
+          clickSound.currentTime = 0;
+          clickSound.play().catch(() => {
+          });
+
+          setTimeout(() => {
+            if (link.hash && link.pathname === window.location.pathname) {
+              const target = document.getElementById(link.hash.slice(1));
+              if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+                return;
+              }
+            }
+            window.location.href = link.href;
+          }, 120);
+        }
+      });
+    });
+  </script> -->
+
+</body>
+
+</html>

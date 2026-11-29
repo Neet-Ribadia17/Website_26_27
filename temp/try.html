@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Lottie Animation</title>
+    <style>
+        .responsive-lottie {
+            width: clamp(10rem, 50vw, 100rem);
+            height: clamp(10rem,50vw, 100rem);
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+    <dotlottie-wc 
+        src="https://lottie.host/7415fa5b-18fa-484e-8e1f-b96381ee259c/5L3vZUAV5h.lottie" 
+        class="responsive-lottie"
+        speed="1" 
+        autoplay 
+        loop>
+    </dotlottie-wc>
+</body>
+</html>

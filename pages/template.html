@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Template Fragments</title>
+</head>
+
+<body>
+  <audio id="click-sound" src="/Robotics_Website_25_26/assets/click_effect.mp3" preload="auto"></audio>
+  <section id="TemplateNavBar">
+    <header>
+      <div class="logo">
+        <a href="../index.html" aria-label="Home">
+          <img src="../assets/lionrobot.png" alt="Logo">
+        </a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="../index.html"><span>Home</span></a></li>
+          <li><a href="about.html"><span>About</span></a></li>
+          <li><a href="contact.html"><span>Contact</span></a></li>
+          <li><a href="robot.html"><span>Robot</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="hamburger">
+        <ul>
+          <li><a href="../index.html"><span>Home</span></a></li>
+          <li><a href="about.html"><span>About</span></a></li>
+          <li><a href="contact.html"><span>Contact</span></a></li>
+          <li><a href="robot.html"><span>Robot</span></a></li>
+        </ul>
+      </div>
+      <button class="hamburger-icon" type="button" aria-label="Open navigation menu" aria-controls="mobile-navigation" aria-expanded="false">
+        <span></span> <span></span> <span></span>
+      </button>
+
+    </header>
+  </section>
+
+
+  <section id="TemplateHero">
+    <div class="hero_sec">
+      <h1>LHS ROBOTICS</h1>
+    </div>
+  </section>
+
+
+  <section id="TemplateFooter">
+    <footer>
+      <div class="footer_links">
+        <div class="footer_link_groups">
+        <div class="footer_sitemap">
+          <h1><span>Navigation</span></h1>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contacts</a></li>
+            <li><a href="robot.html">Robot</a></li>
+          </ul>
+        </div>
+        <div class="footer_bestlink">
+          <h1>BEST Robotics</h1>
+          <ul>
+            <li><a href="https://bestrobotics.org/our-history/">History</a></li>
+            <li><a href="https://bestrobotics.org/our-board/">Leadership</a></li>
+            <li><a href="https://registry.bestrobotics.org/events">Events</a></li>
+            <li><a href="https://bestrobotics.org/sponsors/">Sponsors</a></li>
+          </ul>
+        </div>
+        </div>
+        <div class="footer_tomato">
+        <button class="roma-top-button" type="button" aria-label="Return to top">
+          <span class="roma-top-tomato" aria-hidden="true"><span></span></span>
+          <span class="roma-top-arrow" aria-hidden="true">↑</span>
+        </button>
+        </div>
+      </div>
+
+      <div class="footer_bottom">
+        <div class="footer_heading">
+          <h1>LHS</h1>
+          <h1>ROBOTICS</h1>
+        </div>
+
+        <div class="footer_btmrow">
+          <div class="footer_social">
+            <ul>
+              <li><a href="https://www.instagram.com/leanderhsrobotics/">
+                  <h1>Instagram</h1>
+                </a></li>
+            </ul>
+          </div>
+          <div class="footer_copyright">
+            <h1>&copy; LHS ROBOTICS. All rights reserved</h1>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </section>
+  <script>
+    const clickSound = document.getElementById('click-sound');
+
+    document.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', function (event) {
+        if (
+          event.button === 0 &&
+          !event.metaKey &&
+          !event.ctrlKey &&
+          !event.shiftKey &&
+          !event.altKey
+        ) {
+          event.preventDefault();
+          clickSound.currentTime = 0;
+          clickSound.play().catch(() => {
+          });
+
+          setTimeout(() => {
+            if (link.hash && link.pathname === window.location.pathname) {
+              const target = document.getElementById(link.hash.slice(1));
+              if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+                return;
+              }
+            }
+            window.location.href = link.href;
+          }, 120);
+        }
+      });
+    });
+
+    const romaTopButton = document.querySelector('.roma-top-button');
+    if (romaTopButton) {
+      romaTopButton.addEventListener('click', () => {
+        const start = window.scrollY;
+        const duration = 900;
+        const startedAt = performance.now();
+
+        const animateToTop = (now) => {
+          const progress = Math.min((now - startedAt) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 4);
+          window.scrollTo(0, start * (1 - eased));
+          if (progress < 1) requestAnimationFrame(animateToTop);
+        };
+
+        romaTopButton.classList.add('is-returning');
+        requestAnimationFrame(animateToTop);
+        setTimeout(() => romaTopButton.classList.remove('is-returning'), duration);
+      });
+    }
+  </script>
+</body>
+
+</html>
